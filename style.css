@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+/* FULL SCREEN BACKGROUND */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4, #a18cd1, #fbc2eb);
+    background-size: 400% 400%;
+    animation: bgAnim 10s ease infinite;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes bgAnim {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Center container */
+.container {
+    text-align: center;
+    width: 100%;
+}
+
+/* Glowing main heading */
+.glow-text {
+    font-family: 'Pacifico', cursive;
+    color: #fff;
+    font-size: 50px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 20px #ff0099, 0 0 40px #ff33aa;
+}
+
+/* Button */
+button {
+    padding: 15px 30px;
+    font-size: 22px;
+    border: none;
+    background: #ff0066;
+    color: white;
+    border-radius: 12px;
+    cursor: pointer;
+    font-family: 'Pacifico', cursive;
+    box-shadow: 0 0 20px #ff0066aa;
+    transition: 0.3s;
+}
+button:hover {
+    transform: scale(1.12);
+}
+
+/* Timer text */
+.timer {
+    color: white;
+    font-size: 30px;
+    text-shadow: 0 0 8px black;
+}
+
+/* Moving box */
+#box {
+    width: 100px;
+    height: 100px;
+    background: #ff3d6b;
+    position: absolute;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #ff0055;
+    transition: 0.15s;
+}
+
+/* Animated mini character */
+#character {
+    font-size: 90px;
+    animation: bounce 1s infinite;
+}
+@keyframes bounce {
+    0% {transform: translateY(0);}
+    50% {transform: translateY(-15px);}
+    100% {transform: translateY(0);}
+}
+
+/* BIRTHDAY MESSAGE */
+#message {
+    margin-top: 50px;
+    font-family: 'Pacifico', cursive;
+    font-size: 40px;
+    color: #fff;
+    text-shadow: 0 0 20px #ff0088, 0 0 30px #ff44cc;
+    animation: fadeIn 2s ease-in-out;
+}
+.hidden { display: none; }
+
+/* CONFETTI */
+.confetti {
+    position: fixed;
+    top: -10px;
+    width: 12px;
+    height: 12px;
+    background: hsl(var(--hue), 70%, 60%);
+    animation: fall linear forwards;
+    z-index: 999;
+}
+@keyframes fall {
+    to { transform: translateY(110vh) rotate(720deg); }
+}
+
+/* FLOATING HEARTS */
+.heart {
+    position: fixed;
+    color: #ff88bb;
+    font-size: 30px;
+    animation: floatUp 3s linear forwards;
+}
+
+@keyframes floatUp {
+    from { transform: translateY(0); opacity:1; }
+    to { transform: translateY(-200px); opacity:0; }
+}
+
+/* FLOATING BALLOONS */
+.balloon {
+    position: fixed;
+    bottom: -100px;
+    font-size: 50px;
+    animation: rise 6s linear forwards;
+}
+
+@keyframes rise {
+    from { transform: translateY(0); opacity:1; }
+    to { transform: translateY(-120vh); opacity: 0; }
+}
+
+/* GLITTER SPARKLES */
+.sparkle {
+    position: fixed;
+    width: 8px;
+    height: 8px;
+    background: white;
+    border-radius: 50%;
+    animation: sparkleAnim 1.5s linear forwards;
+    opacity: 0.8;
+}
+
+@keyframes sparkleAnim {
+    from {opacity:1; transform: scale(1);}
+    to {opacity:0; transform: scale(3);}
+}
